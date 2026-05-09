@@ -90,30 +90,6 @@ Smart sorting functions that organize tickets by priority level, ensuring bugs a
 
 ## 🔧 Available Scripts
 
-### `npm start`
-
-Runs the app in development mode at [http://localhost:3000](http://localhost:3000)
-
-### `npm test`
-
-Launches the test runner in interactive watch mode
-
-src/
-├── components/
-│ ├── TicketForm.js # Form for creating/editing tickets
-│ ├── TicketItem.js # Individual ticket display
-│ └── TicketList.js # List of all tickets
-├── reducers/
-│ └── ticketReducer.js # State management logic
-├── utilities/
-│ └── sortingUtilities.js # Sorting functions
-├── App.js # Main component
-└── styles.css # Global styles
-
-```
-
-## 🔧 Available Scripts
-
 - `npm start` - Run development server
 - `npm test` - Launch test runner
 - `npm run build` - Build for production
@@ -125,4 +101,7 @@ Contributions are welcome! Fork the project, create a feature branch, and submit
 ## 📝 License
 
 This project is open source and available under the [MIT License](LICENSE).
-```
+
+---
+
+**Happy Bug Blasting!** 🐛💥
