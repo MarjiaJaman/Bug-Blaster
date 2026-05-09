@@ -1,0 +1,328 @@
+/* Modern Bug Blaster Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+h1 {
+    margin: 0;
+    padding: 40px 20px 20px;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    letter-spacing: 1px;
+}
+
+h1::before {
+    content: '🐛 ';
+}
+
+h2 {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+textarea {
+    font-family: inherit;
+    min-height: 120px;
+    resize: vertical;
+}
+
+label {
+    display: block;
+    padding-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Ticket Form Styles */
+.ticket-form {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    margin-bottom: 40px;
+}
+
+/* Results Section */
+.results {
+    margin-top: 40px;
+}
+
+.results select {
+    background: white;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    color: #444;
+    cursor: pointer;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.results select:hover {
+    border-color: rgba(255, 255, 255, 0.6);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.results select:focus {
+    outline: none;
+    border-color: #2c5364;
+}
+
+/* Ticket List */
+.ticket-list {
+    margin-bottom: 100px;
+}
+
+.ticket-item {
+    background: white;
+    padding: 25px;
+    padding-left: 35px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    border-left: 5px solid transparent;
+}
+
+.ticket-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.ticket-item h3 {
+    margin: 0 0 15px 0;
+    color: #2d3748;
+    font-size: 1.4rem;
+}
+
+.ticket-item p {
+    color: #4a5568;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Priority Fieldset */
+.priority-fieldset {
+    border: 2px solid #e2e8f0;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background: #f7fafc;
+}
+
+.priority-fieldset legend {
+    padding: 0 10px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.priority-label {
+    margin: 5px 15px;
+    font-weight: 600;
+    color: #555;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.priority-label:hover {
+    background: #e2e8f0;
+}
+
+.priority-input {
+    margin-right: 8px;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+/* Form Input */
+.form-input {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: 2px solid #e2e8f0;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #2c5364;
+    box-shadow: 0 0 0 3px rgba(44, 83, 100, 0.1);
+}
+
+/* Buttons */
+.button {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(17, 153, 142, 0.3);
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(17, 153, 142, 0.5);
+}
+
+.button:active {
+    transform: translateY(0);
+}
+
+.ticket-item .button {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    margin-right: 10px;
+}
+
+.ticket-item .button:first-of-type {
+    background: linear-gradient(135deg, #fc4a1a 0%, #f7b733 100%);
+}
+
+.ticket-item .button:first-of-type:hover {
+    box-shadow: 0 6px 15px rgba(252, 74, 26, 0.4);
+}
+
+/* Priority Dots */
+.priority-dot {
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    position: absolute;
+    left: 10px;
+    top: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+}
+
+.priority-low {
+    background: linear-gradient(135deg, #56ab2f 0%, #a8e063 100%);
+}
+
+.priority-medium {
+    background: linear-gradient(135deg, #f2994a 0%, #f2c94c 100%);
+}
+
+.priority-high {
+    background: linear-gradient(135deg, #eb3349 0%, #f45c43 100%);
+}
+
+/* Priority-based border colors */
+.ticket-item:has(.priority-low) {
+    border-left-color: #56ab2f;
+}
+
+.ticket-item:has(.priority-medium) {
+    border-left-color: #f2994a;
+}
+
+.ticket-item:has(.priority-high) {
+    border-left-color: #eb3349;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 2rem;
+        padding: 30px 10px 15px;
+    }
+    
+    .ticket-form {
+        padding: 20px;
+    }
+    
+    .ticket-item {
+        padding: 20px;
+        padding-left: 30px;
+    }
+    
+    .button {
+        padding: 10px 18px;
+        font-size: 0.9rem;
+    }
+    
+    .priority-fieldset {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .priority-label {
+        margin: 8px 0;
+    }
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
